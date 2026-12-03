@@ -1,5 +1,6 @@
 domain,source_domain,category
 www.amazon.ca,amazon.ca,Businesses
+www.canada.ca,canada.ca,Businesses
 www.cbc.ca,cbc.ca,News & media
 www.google.com,google.ca,Businesses
 www.utoronto.ca,utoronto.ca,Universities & colleges
@@ -50,6 +51,7 @@ www.eventbrite.ca,eventbrite.ca,Businesses
 www.newswire.ca,newswire.ca,News & media
 whc.ca,whc.ca,Businesses
 www.indigo.ca,indigo.ca,Businesses
+www.bestbuy.ca,bestbuy.ca,Businesses
 www.dal.ca,dal.ca,Universities & colleges
 carleton.ca,carleton.ca,Universities & colleges
 www.uottawa.ca,uottawa.ca,Universities & colleges
@@ -84,6 +86,7 @@ thecanadianencyclopedia.ca,thecanadianencyclopedia.ca,Non-profits & associations
 www.noovomoi.ca,sympatico.ca,Businesses
 www.torontomu.ca,torontomu.ca,Universities & colleges
 www.yelp.ca,yelp.ca,Businesses
+www.jobbank.gc.ca,jobbank.gc.ca,Government & public agencies
 wlu.ca,wlu.ca,Universities & colleges
 www.usherbrooke.ca,usherbrooke.ca,Universities & colleges
 www.audible.ca,audible.ca,Businesses
@@ -157,6 +160,7 @@ www.tru.ca,tru.ca,Universities & colleges
 canadiangeographic.ca,canadiangeographic.ca,News & media
 www.viarail.ca,viarail.ca,Government & public agencies
 www2.gov.bc.ca,gov.bc.ca,Government & public agencies
+www.bmw.ca,bmw.ca,Businesses
 muug.ca,muug.ca,Non-profits & associations
 reseau.uquebec.ca,uquebec.ca,Universities & colleges
 www.athabascau.ca,athabascau.ca,Universities & colleges
@@ -233,6 +237,7 @@ www.nait.ca,nait.ca,Universities & colleges
 www.tsc.ca,tsc.ca,Businesses
 www.hec.ca,hec.ca,Universities & colleges
 www.uqtr.ca,uqtr.ca,Universities & colleges
+www.pets.ca,pets.ca,Businesses
 www.alc.ca,alc.ca,Government & public agencies
 www.rebel.com,domainsatcost.ca,Businesses
 www.upei.ca,upei.ca,Universities & colleges
@@ -241,6 +246,7 @@ humber.ca,humber.ca,Universities & colleges
 www.nissan.ca,nissan.ca,Businesses
 www.payworks.ca,payworks.ca,Businesses
 www.webdomaine.ca,webdomaine.ca,Businesses
+www.opentable.ca,opentable.ca,Businesses
 www.sunwing.ca,sunwing.ca,Businesses
 www.healthlinkbc.ca,healthlinkbc.ca,Hospitals & health authorities
 www.smu.ca,smu.ca,Universities & colleges
@@ -843,6 +849,8 @@ maskatel.ca,maskatel.ca,Businesses
 thevarsity.ca,thevarsity.ca,News & media
 condos.ca,condos.ca,Businesses
 www.generalappliances.ca,generalappliances.ca,Businesses
+www.eluta.ca,eluta.ca,Businesses
+resist.ca,resist.ca,Non-profits & associations
 publicmobile.ca,publicmobile.ca,Businesses
 www.expediacruises.com,expediacruises.ca,Businesses
 www.brokerlink.ca,brokerlink.ca,Businesses
@@ -938,6 +946,7 @@ www.c21.ca,c21.ca,Businesses
 www.mazda.ca,mazda.ca,Businesses
 nouveaucinema.ca,nouveaucinema.ca,Businesses
 www.policesolution.ca,policesolutions.ca,Businesses
+www.guichetemplois.gc.ca,guichetemplois.gc.ca,Government & public agencies
 www.theobserver.ca,theobserver.ca,News & media
 www.golfcanada.ca,golfcanada.ca,Non-profits & associations
 www.inmemoriam.ca,inmemoriam.ca,Businesses
@@ -990,12 +999,3 @@ www.cbu.ca,cbu.ca,Universities & colleges
 switch.ca,switch.ca,Businesses
 montrealbits.com,huffpost.ca,News & media
 www.bclaws.gov.bc.ca,bclaws.ca,Government & public agencies
-creativeone.ca,creativeone.ca,Businesses
-thecse.com,thecse.ca,Businesses
-www.lhsc.on.ca,lhsc.on.ca,Hospitals & health authorities
-rentfaster.ca,rentfaster.ca,Businesses
-michelf.ca,michelf.ca,Businesses
-goc411.ca,goc411.ca,Businesses
-www.restoquebec.ca,restoquebec.ca,Businesses
-www.everythingwine.ca,everythingwine.ca,Businesses
-www.financeit.io,financeit.ca,Businesses

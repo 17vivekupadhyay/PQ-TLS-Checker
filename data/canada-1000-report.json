@@ -36,6 +36,38 @@
       }
     },
     {
+      "domain": "www.canada.ca",
+      "name": "canada.ca (#1085)",
+      "sector": ".ca domain",
+      "result": {
+        "host": "www.canada.ca",
+        "checkedAt": "2026-12-03T15:46:59Z",
+        "cached": false,
+        "verdict": "classical_only",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "CurveP256",
+          "groupId": 23,
+          "cipherSuite": "TLS_AES_128_GCM_SHA256",
+          "handshakeMs": 161
+        },
+        "pqOnlyProbe": {
+          "ok": false,
+          "reason": "network"
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "RSA",
+          "keyDetail": "2048-bit",
+          "signatureAlgorithm": "SHA256-RSA",
+          "subject": "*.canada.ca",
+          "issuer": "GeoTrust TLS RSA CA G1",
+          "notAfter": "2027-03-11T23:59:59Z"
+        }
+      }
+    },
+    {
       "domain": "www.cbc.ca",
       "name": "cbc.ca (#1094)",
       "sector": ".ca domain",
@@ -1636,6 +1668,38 @@
       }
     },
     {
+      "domain": "www.bestbuy.ca",
+      "name": "bestbuy.ca (#12369)",
+      "sector": ".ca domain",
+      "result": {
+        "host": "www.bestbuy.ca",
+        "checkedAt": "2026-12-03T15:47:00Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_256_GCM_SHA384",
+          "handshakeMs": 52
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "ECDSA",
+          "keyDetail": "P-256",
+          "signatureAlgorithm": "ECDSA-SHA384",
+          "subject": "www.bestbuy.ca",
+          "issuer": "DigiCert Global G3 TLS ECC SHA384 2020 CA1",
+          "notAfter": "2027-03-05T23:59:59Z"
+        }
+      }
+    },
+    {
       "domain": "www.dal.ca",
       "name": "dal.ca (#12387)",
       "sector": ".ca domain",
@@ -2720,6 +2784,38 @@
           "subject": "yelp.ca",
           "issuer": "GlobalSign Atlas R46 DV TLS CA 2026 Q4",
           "notAfter": "2027-05-15T17:59:58Z"
+        }
+      }
+    },
+    {
+      "domain": "www.jobbank.gc.ca",
+      "name": "jobbank.gc.ca (#19347)",
+      "sector": ".ca domain",
+      "result": {
+        "host": "www.jobbank.gc.ca",
+        "checkedAt": "2026-12-03T15:47:01Z",
+        "cached": false,
+        "verdict": "classical_only",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "CurveP256",
+          "groupId": 23,
+          "cipherSuite": "TLS_AES_128_GCM_SHA256",
+          "handshakeMs": 105
+        },
+        "pqOnlyProbe": {
+          "ok": false,
+          "reason": "network"
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "ECDSA",
+          "keyDetail": "P-256",
+          "signatureAlgorithm": "ECDSA-SHA384",
+          "subject": "www.jobbank.gc.ca",
+          "issuer": "Entrust OV TLS Issuing ECC CA 2",
+          "notAfter": "2027-03-25T23:59:59Z"
         }
       }
     },
@@ -5056,6 +5152,38 @@
           "subject": "gov.bc.ca",
           "issuer": "Entrust OV TLS Issuing RSA CA 2",
           "notAfter": "2027-01-13T23:59:59Z"
+        }
+      }
+    },
+    {
+      "domain": "www.bmw.ca",
+      "name": "bmw.ca (#40470)",
+      "sector": ".ca domain",
+      "result": {
+        "host": "www.bmw.ca",
+        "checkedAt": "2026-12-03T15:47:02Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_256_GCM_SHA384",
+          "handshakeMs": 143
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "RSA",
+          "keyDetail": "2048-bit",
+          "signatureAlgorithm": "SHA256-RSA",
+          "subject": "www.bmw.com",
+          "issuer": "YR2",
+          "notAfter": "2027-01-20T04:14:20Z"
         }
       }
     },
@@ -7491,6 +7619,38 @@
       }
     },
     {
+      "domain": "www.pets.ca",
+      "name": "pets.ca (#56577)",
+      "sector": ".ca domain",
+      "result": {
+        "host": "www.pets.ca",
+        "checkedAt": "2026-12-03T15:47:03Z",
+        "cached": false,
+        "verdict": "classical_only",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519",
+          "groupId": 29,
+          "cipherSuite": "TLS_AES_128_GCM_SHA256",
+          "handshakeMs": 78
+        },
+        "pqOnlyProbe": {
+          "ok": false,
+          "reason": "network"
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "RSA",
+          "keyDetail": "2048-bit",
+          "signatureAlgorithm": "SHA256-RSA",
+          "subject": "webmail.pets.ca",
+          "issuer": "YR1",
+          "notAfter": "2027-02-25T06:01:39Z"
+        }
+      }
+    },
+    {
       "domain": "www.alc.ca",
       "name": "alc.ca (#56705)",
       "sector": ".ca domain",
@@ -7743,6 +7903,38 @@
           "subject": "webdomaine.ca",
           "issuer": "YR2",
           "notAfter": "2027-02-05T04:43:45Z"
+        }
+      }
+    },
+    {
+      "domain": "www.opentable.ca",
+      "name": "opentable.ca (#58470)",
+      "sector": ".ca domain",
+      "result": {
+        "host": "www.opentable.ca",
+        "checkedAt": "2026-12-03T15:47:04Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_256_GCM_SHA384",
+          "handshakeMs": 49
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "RSA",
+          "keyDetail": "2048-bit",
+          "signatureAlgorithm": "SHA256-RSA",
+          "subject": "opentable.ca",
+          "issuer": "YR1",
+          "notAfter": "2027-01-17T09:21:04Z"
         }
       }
     },
@@ -26988,6 +27180,58 @@
       }
     },
     {
+      "domain": "www.eluta.ca",
+      "name": "eluta.ca (#187006)",
+      "sector": ".ca domain",
+      "result": {
+        "host": "www.eluta.ca",
+        "checkedAt": "2026-12-03T15:47:05Z",
+        "cached": false,
+        "verdict": "unreachable",
+        "classicalFallbackProbe": {
+          "ok": false,
+          "reason": "network"
+        },
+        "failure": {
+          "stage": "handshake",
+          "reason": "network",
+          "message": "A network error occurred."
+        }
+      }
+    },
+    {
+      "domain": "resist.ca",
+      "name": "resist.ca (#187190)",
+      "sector": ".ca domain",
+      "result": {
+        "host": "resist.ca",
+        "checkedAt": "2026-12-03T15:47:06Z",
+        "cached": false,
+        "verdict": "classical_only",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519",
+          "groupId": 29,
+          "cipherSuite": "TLS_AES_128_GCM_SHA256",
+          "handshakeMs": 17
+        },
+        "pqOnlyProbe": {
+          "ok": false,
+          "reason": "network"
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "RSA",
+          "keyDetail": "2048-bit",
+          "signatureAlgorithm": "SHA256-RSA",
+          "subject": "resist.ca",
+          "issuer": "YR1",
+          "notAfter": "2027-01-09T05:54:21Z"
+        }
+      }
+    },
+    {
       "domain": "publicmobile.ca",
       "name": "publicmobile.ca (#187357)",
       "sector": ".ca domain",
@@ -30029,6 +30273,38 @@
       }
     },
     {
+      "domain": "www.guichetemplois.gc.ca",
+      "name": "guichetemplois.gc.ca (#206363)",
+      "sector": ".ca domain",
+      "result": {
+        "host": "www.guichetemplois.gc.ca",
+        "checkedAt": "2026-12-03T15:47:07Z",
+        "cached": false,
+        "verdict": "classical_only",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "CurveP256",
+          "groupId": 23,
+          "cipherSuite": "TLS_AES_128_GCM_SHA256",
+          "handshakeMs": 59
+        },
+        "pqOnlyProbe": {
+          "ok": false,
+          "reason": "network"
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "ECDSA",
+          "keyDetail": "P-256",
+          "signatureAlgorithm": "ECDSA-SHA384",
+          "subject": "www.jobbank.gc.ca",
+          "issuer": "Entrust OV TLS Issuing ECC CA 2",
+          "notAfter": "2027-03-25T23:59:59Z"
+        }
+      }
+    },
+    {
       "domain": "www.theobserver.ca",
       "name": "theobserver.ca (#206455)",
       "sector": ".ca domain",
@@ -31690,294 +31966,6 @@
           "subject": "www.bclaws.gov.bc.ca",
           "issuer": "Entrust OV TLS Issuing RSA CA 2",
           "notAfter": "2027-01-23T23:59:59Z"
-        }
-      }
-    },
-    {
-      "domain": "creativeone.ca",
-      "name": "creativeone.ca (#220094)",
-      "sector": ".ca domain",
-      "result": {
-        "host": "creativeone.ca",
-        "checkedAt": "2026-12-03T15:36:39Z",
-        "cached": false,
-        "verdict": "pq_ready",
-        "negotiated": {
-          "probe": "browser",
-          "tlsVersion": "TLS 1.3",
-          "group": "X25519MLKEM768",
-          "groupId": 4588,
-          "cipherSuite": "TLS_AES_256_GCM_SHA384",
-          "handshakeMs": 30
-        },
-        "pqOnlyProbe": {
-          "ok": true,
-          "skipped": true
-        },
-        "certificate": {
-          "valid": true,
-          "keyType": "RSA",
-          "keyDetail": "2048-bit",
-          "signatureAlgorithm": "SHA256-RSA",
-          "subject": "creativeone.ca",
-          "issuer": "GeoTrust G5 TLS RSA4096 SHA384 2022 CA1",
-          "notAfter": "2027-05-15T23:59:59Z"
-        }
-      }
-    },
-    {
-      "domain": "thecse.com",
-      "name": "thecse.ca (#220373)",
-      "sector": ".ca domain",
-      "result": {
-        "host": "thecse.com",
-        "checkedAt": "2026-12-03T15:36:40Z",
-        "cached": false,
-        "verdict": "pq_ready",
-        "negotiated": {
-          "probe": "browser",
-          "tlsVersion": "TLS 1.3",
-          "group": "X25519MLKEM768",
-          "groupId": 4588,
-          "cipherSuite": "TLS_AES_128_GCM_SHA256",
-          "handshakeMs": 16
-        },
-        "pqOnlyProbe": {
-          "ok": true,
-          "skipped": true
-        },
-        "certificate": {
-          "valid": true,
-          "keyType": "ECDSA",
-          "keyDetail": "P-256",
-          "signatureAlgorithm": "ECDSA-SHA256",
-          "subject": "thecse.com",
-          "issuer": "WE1",
-          "notAfter": "2027-02-24T13:46:39Z"
-        }
-      }
-    },
-    {
-      "domain": "www.lhsc.on.ca",
-      "name": "lhsc.on.ca (#220511)",
-      "sector": ".ca domain",
-      "result": {
-        "host": "www.lhsc.on.ca",
-        "checkedAt": "2026-12-03T15:36:41Z",
-        "cached": false,
-        "verdict": "pq_ready",
-        "negotiated": {
-          "probe": "browser",
-          "tlsVersion": "TLS 1.3",
-          "group": "X25519MLKEM768",
-          "groupId": 4588,
-          "cipherSuite": "TLS_AES_256_GCM_SHA384",
-          "handshakeMs": 32
-        },
-        "pqOnlyProbe": {
-          "ok": true,
-          "skipped": true
-        },
-        "certificate": {
-          "valid": true,
-          "keyType": "RSA",
-          "keyDetail": "2048-bit",
-          "signatureAlgorithm": "SHA256-RSA",
-          "subject": "www.lhsc.on.ca",
-          "issuer": "YR1",
-          "notAfter": "2027-01-27T12:09:20Z"
-        }
-      }
-    },
-    {
-      "domain": "rentfaster.ca",
-      "name": "rentfaster.ca (#220647)",
-      "sector": ".ca domain",
-      "result": {
-        "host": "rentfaster.ca",
-        "checkedAt": "2026-12-03T15:36:42Z",
-        "cached": false,
-        "verdict": "pq_ready",
-        "negotiated": {
-          "probe": "browser",
-          "tlsVersion": "TLS 1.3",
-          "group": "X25519MLKEM768",
-          "groupId": 4588,
-          "cipherSuite": "TLS_AES_128_GCM_SHA256",
-          "handshakeMs": 29
-        },
-        "pqOnlyProbe": {
-          "ok": true,
-          "skipped": true
-        },
-        "certificate": {
-          "valid": true,
-          "keyType": "ECDSA",
-          "keyDetail": "P-256",
-          "signatureAlgorithm": "ECDSA-SHA256",
-          "subject": "rentfaster.ca",
-          "issuer": "WE1",
-          "notAfter": "2027-01-31T00:24:50Z"
-        }
-      }
-    },
-    {
-      "domain": "michelf.ca",
-      "name": "michelf.ca (#220805)",
-      "sector": ".ca domain",
-      "result": {
-        "host": "michelf.ca",
-        "checkedAt": "2026-12-03T15:36:43Z",
-        "cached": false,
-        "verdict": "classical_only",
-        "negotiated": {
-          "probe": "browser",
-          "tlsVersion": "TLS 1.3",
-          "group": "X25519",
-          "groupId": 29,
-          "cipherSuite": "TLS_AES_128_GCM_SHA256",
-          "handshakeMs": 31
-        },
-        "pqOnlyProbe": {
-          "ok": false,
-          "reason": "network"
-        },
-        "certificate": {
-          "valid": true,
-          "keyType": "RSA",
-          "keyDetail": "2048-bit",
-          "signatureAlgorithm": "SHA256-RSA",
-          "subject": "michelf.ca",
-          "issuer": "YR2",
-          "notAfter": "2027-01-27T00:53:40Z"
-        }
-      }
-    },
-    {
-      "domain": "goc411.ca",
-      "name": "goc411.ca (#220856)",
-      "sector": ".ca domain",
-      "result": {
-        "host": "goc411.ca",
-        "checkedAt": "2026-12-03T15:36:44Z",
-        "cached": false,
-        "verdict": "pq_ready",
-        "negotiated": {
-          "probe": "browser",
-          "tlsVersion": "TLS 1.3",
-          "group": "X25519MLKEM768",
-          "groupId": 4588,
-          "cipherSuite": "TLS_AES_128_GCM_SHA256",
-          "handshakeMs": 25
-        },
-        "pqOnlyProbe": {
-          "ok": true,
-          "skipped": true
-        },
-        "certificate": {
-          "valid": true,
-          "keyType": "ECDSA",
-          "keyDetail": "P-256",
-          "signatureAlgorithm": "ECDSA-SHA256",
-          "subject": "goc411.ca",
-          "issuer": "WE1",
-          "notAfter": "2027-02-24T15:32:36Z"
-        }
-      }
-    },
-    {
-      "domain": "www.restoquebec.ca",
-      "name": "restoquebec.ca (#220894)",
-      "sector": ".ca domain",
-      "result": {
-        "host": "www.restoquebec.ca",
-        "checkedAt": "2026-12-03T15:36:45Z",
-        "cached": false,
-        "verdict": "pq_ready",
-        "negotiated": {
-          "probe": "browser",
-          "tlsVersion": "TLS 1.3",
-          "group": "X25519MLKEM768",
-          "groupId": 4588,
-          "cipherSuite": "TLS_AES_128_GCM_SHA256",
-          "handshakeMs": 33
-        },
-        "pqOnlyProbe": {
-          "ok": true,
-          "skipped": true
-        },
-        "certificate": {
-          "valid": true,
-          "keyType": "ECDSA",
-          "keyDetail": "P-256",
-          "signatureAlgorithm": "ECDSA-SHA256",
-          "subject": "restoquebec.ca",
-          "issuer": "WE1",
-          "notAfter": "2027-01-09T04:57:23Z"
-        }
-      }
-    },
-    {
-      "domain": "www.everythingwine.ca",
-      "name": "everythingwine.ca (#220959)",
-      "sector": ".ca domain",
-      "result": {
-        "host": "www.everythingwine.ca",
-        "checkedAt": "2026-12-03T15:36:46Z",
-        "cached": false,
-        "verdict": "pq_ready",
-        "negotiated": {
-          "probe": "browser",
-          "tlsVersion": "TLS 1.3",
-          "group": "X25519MLKEM768",
-          "groupId": 4588,
-          "cipherSuite": "TLS_AES_128_GCM_SHA256",
-          "handshakeMs": 19
-        },
-        "pqOnlyProbe": {
-          "ok": true,
-          "skipped": true
-        },
-        "certificate": {
-          "valid": true,
-          "keyType": "ECDSA",
-          "keyDetail": "P-256",
-          "signatureAlgorithm": "ECDSA-SHA256",
-          "subject": "www.everythingwine.ca",
-          "issuer": "WE1",
-          "notAfter": "2027-02-20T13:42:45Z"
-        }
-      }
-    },
-    {
-      "domain": "www.financeit.io",
-      "name": "financeit.ca (#221445)",
-      "sector": ".ca domain",
-      "result": {
-        "host": "www.financeit.io",
-        "checkedAt": "2026-12-03T15:36:47Z",
-        "cached": false,
-        "verdict": "pq_ready",
-        "negotiated": {
-          "probe": "browser",
-          "tlsVersion": "TLS 1.3",
-          "group": "X25519MLKEM768",
-          "groupId": 4588,
-          "cipherSuite": "TLS_AES_128_GCM_SHA256",
-          "handshakeMs": 202
-        },
-        "pqOnlyProbe": {
-          "ok": true,
-          "skipped": true
-        },
-        "certificate": {
-          "valid": true,
-          "keyType": "RSA",
-          "keyDetail": "2048-bit",
-          "signatureAlgorithm": "SHA256-RSA",
-          "subject": "www.financeit.io",
-          "issuer": "Amazon RSA 2048 M04",
-          "notAfter": "2027-05-15T23:59:59Z"
         }
       }
     }

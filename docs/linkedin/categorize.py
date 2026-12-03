@@ -37,12 +37,12 @@ brampton bcparks bcassessment justice.gc edc ontariocourts agco tcps2core london
 calgarylibrary rtcquebec kelowna victoria trca wsib osc burlington ingenium burnaby durham
 pentictonlibrary meteo.gc saskjobs markham fcc-fac citywindsor banqueducanada gov.nl kitchener nlc-bnc
 westvancouver york workbc gcsurplus guelph dfo-mpo.gc oakville humanrights vaughan bclaws canadabusiness
-securities-administrators viarail mint alc sedarplus
+securities-administrators viarail mint alc sedarplus jobbank.gc guichetemplois.gc
 """
 HEALTH = """
 albertahealthservices camh cancercareontario uhn healthlinkbc sickkids nshealth vch toh cihi
 publichealthontario fraserhealth phsa sunnybrook bccdc aboutkidshealth interiorhealth islandhealth
-kingstonhsc nlhealthservices connexontario ontariohealth lhsc.on clicsante ohri blood
+kingstonhsc nlhealthservices connexontario ontariohealth clicsante ohri blood
 """
 MEDIA = """
 cbc ctvnews globalnews lapresse radio-canada sportsnet tsn bnnbloomberg torontosun citynews
@@ -67,7 +67,7 @@ macdonaldlaurier usports golfcanada mediasmarts alloprof.qc inaturalist cioosatl
 ciro mentalhealthcommission 211 cmha innovation perimeterinstitute triumf banffcentre openparliament
 borealisdata frdr birs ogsl nosorigines.qc canadiana thecanadianencyclopedia ourontario
 maritimehistoryofthegreatlakes hmdb cptdb mstdn lemmy 2024tonycotesummergames lso college-ic
-cma hockeycanada
+cma hockeycanada resist
 """
 
 GROUPS = [
