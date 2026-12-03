@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Post-quantum key exchange by sector</title>
+<style>
+  .viz-root { color-scheme: light; --surface-1:#fcfcfb; --text-primary:#0b0b0b; --text-secondary:#52514e; --text-muted:#6f6e69; --grid:#e6e5e1; --axis:#c9c8c2; --series-1:#2a78d6; }
+  * { box-sizing:border-box; margin:0; }
+  html, body { width:600px; height:600px; }
+  body { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing:antialiased; }
+  .viz-root { width:600px; height:600px; padding:44px; background:var(--surface-1); color:var(--text-primary); display:flex; flex-direction:column; }
+  .eyebrow { font-size:12px; font-weight:600; color:var(--text-secondary); }
+  h1 { margin-top:10px; font-size:26px; line-height:1.2; font-weight:700; letter-spacing:-0.01em; }
+  .sub { margin-top:6px; font-size:13.5px; line-height:1.4; color:var(--text-secondary); }
+  svg { margin-top:26px; overflow:visible; }
+  svg text { font-family:inherit; }
+  .grid { stroke:var(--grid); stroke-width:1; } .grid.base { stroke:var(--axis); }
+  .tick { font-size:11px; fill:var(--text-muted); font-variant-numeric:tabular-nums; }
+  .bar { fill:var(--series-1); }
+  .val { font-size:15px; font-weight:650; fill:var(--text-primary); }
+  .cat { font-size:13.5px; font-weight:500; fill:var(--text-primary); }
+  .count { font-size:11.5px; fill:var(--text-secondary); }
+  footer { margin-top:auto; font-size:10.5px; line-height:1.45; color:var(--text-secondary); }
+</style></head>
+<body><div class="viz-root">
+  <div class="eyebrow">Post-quantum TLS in Canada · scanned December 3, 2026</div>
+  <h1>Banks lead, universities trail</h1>
+  <p class="sub">Share of major Canadian sites that negotiate hybrid post-quantum key exchange (X25519MLKEM768), by sector</p>
+  <svg width="512" height="372" role="img" aria-label="Banks 10 of 10, Retail 10 of 10, Telecom 9 of 10, Government 7 of 10, Universities 6 of 10"><line x1="40" x2="512" y1="318" y2="318" class="grid base"/><text x="32" y="318" class="tick" text-anchor="end" dominant-baseline="central">0%</text><line x1="40" x2="512" y1="244.5" y2="244.5" class="grid"/><text x="32" y="244.5" class="tick" text-anchor="end" dominant-baseline="central">25%</text><line x1="40" x2="512" y1="171" y2="171" class="grid"/><text x="32" y="171" class="tick" text-anchor="end" dominant-baseline="central">50%</text><line x1="40" x2="512" y1="97.5" y2="97.5" class="grid"/><text x="32" y="97.5" class="tick" text-anchor="end" dominant-baseline="central">75%</text><line x1="40" x2="512" y1="24" y2="24" class="grid"/><text x="32" y="24" class="tick" text-anchor="end" dominant-baseline="central">100%</text><path d="M75.2,318 V28 Q75.2,24 79.2,24 H95.2 Q99.2,24 99.2,28 V318 Z" class="bar"/><text x="87.2" y="15" class="val" text-anchor="middle">100%</text><text x="87.2" y="340" class="cat" text-anchor="middle">Banks</text><text x="87.2" y="358" class="count" text-anchor="middle">10 of 10 sites</text><path d="M169.6,318 V28 Q169.6,24 173.6,24 H189.6 Q193.6,24 193.6,28 V318 Z" class="bar"/><text x="181.6" y="15" class="val" text-anchor="middle">100%</text><text x="181.6" y="340" class="cat" text-anchor="middle">Retail</text><text x="181.6" y="358" class="count" text-anchor="middle">10 of 10 sites</text><path d="M264,318 V57.4 Q264,53.4 268,53.4 H284 Q288,53.4 288,57.4 V318 Z" class="bar"/><text x="276" y="44.4" class="val" text-anchor="middle">90%</text><text x="276" y="340" class="cat" text-anchor="middle">Telecom</text><text x="276" y="358" class="count" text-anchor="middle">9 of 10 sites</text><path d="M358.4,318 V116.2 Q358.4,112.2 362.4,112.2 H378.4 Q382.4,112.2 382.4,116.2 V318 Z" class="bar"/><text x="370.4" y="103.2" class="val" text-anchor="middle">70%</text><text x="370.4" y="340" class="cat" text-anchor="middle">Government</text><text x="370.4" y="358" class="count" text-anchor="middle">7 of 10 sites</text><path d="M452.8,318 V145.6 Q452.8,141.6 456.8,141.6 H472.8 Q476.8,141.6 476.8,145.6 V318 Z" class="bar"/><text x="464.8" y="132.6" class="val" text-anchor="middle">60%</text><text x="464.8" y="340" class="cat" text-anchor="middle">Universities</text><text x="464.8" y="358" class="count" text-anchor="middle">6 of 10 sites</text></svg>
+  <footer>Up to three TLS handshakes per site, no HTTP requests. Measures key exchange only; certificates are still classical almost everywhere.</footer>
+</div></body></html>
