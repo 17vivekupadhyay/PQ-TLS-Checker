@@ -1,0 +1,101 @@
+domain,name,sector
+www.rbc.com,"RBC",Financials
+www.td.com,"TD Bank Group",Financials
+www.scotiabank.com,"Scotiabank",Financials
+www.bmo.com,"BMO",Financials
+www.cibc.com,"CIBC",Financials
+www.nbc.ca,"National Bank",Financials
+manulife.com,"Manulife",Financials
+www.sunlife.com,"Sun Life",Financials
+www.greatwestlifeco.com,"Great-West Lifeco",Financials
+www.intactfc.com,"Intact Financial",Financials
+www.fairfax.ca,"Fairfax Financial",Financials
+www.brookfield.com,"Brookfield",Financials
+www.powercorporation.com,"Power Corporation",Financials
+tmx.com,"TMX Group",Financials
+www.igmfinancial.com,"IGM Financial",Financials
+onex.com,"Onex",Financials
+www.desjardins.com,"Desjardins",Financials
+ci.com,"CI Financial",Financials
+www.enbridge.com,"Enbridge",Energy
+www.tcenergy.com,"TC Energy",Energy
+www.suncor.com,"Suncor",Energy
+www.cnrl.com,"Canadian Natural Resources",Energy
+cenovus.com,"Cenovus",Energy
+www.imperialoil.ca,"Imperial Oil",Energy
+www.pembina.com,"Pembina Pipeline",Energy
+www.tourmalineoil.com,"Tourmaline Oil",Energy
+www.arcresources.com,"ARC Resources",Energy
+www.keyera.com,"Keyera",Energy
+www.wcpd.com,"Whitecap Resources",Energy
+fortisinc.com,"Fortis",Utilities
+www.hydroone.com,"Hydro One",Utilities
+www.emera.com,"Emera",Utilities
+bep.brookfield.com,"Brookfield Renewable",Utilities
+algonquinpower.com,"Algonquin Power",Utilities
+hydroquebec.com,"Hydro-Québec",Utilities
+opg.com,"Ontario Power Generation",Utilities
+www.bchydro.com,"BC Hydro",Utilities
+www.capitalpower.com,"Capital Power",Utilities
+www.atco.com,"ATCO",Utilities
+www.bce.ca,"BCE",Telecom & Media
+www.rogers.com,"Rogers",Telecom & Media
+www.telus.com,"TELUS",Telecom & Media
+www.quebecor.com,"Quebecor",Telecom & Media
+www.cogeco.ca,"Cogeco",Telecom & Media
+www.corusent.com,"Corus Entertainment",Telecom & Media
+www.cbc.ca,"CBC/Radio-Canada",Telecom & Media
+globalnews.ca,"Global News",Telecom & Media
+www.thestar.com,"Toronto Star",Telecom & Media
+www.theglobeandmail.com,"The Globe and Mail",Telecom & Media
+www.shopify.com,"Shopify",Technology
+www.opentext.com,"OpenText",Technology
+www.cgi.com,"CGI",Technology
+www.csisoftware.com,"Constellation Software",Technology
+www.descartes.com,"Descartes Systems",Technology
+www.lightspeedhq.com,"Lightspeed",Technology
+www.wealthsimple.com,"Wealthsimple",Technology
+www.coveo.com,"Coveo",Technology
+www.celestica.com,"Celestica",Technology
+www.blackberry.com,"BlackBerry",Technology
+www.loblaw.ca,"Loblaw",Retail & Consumer
+www.metro.ca,"Metro",Retail & Consumer
+empireco.ca,"Empire (Sobeys)",Retail & Consumer
+www.dollarama.com,"Dollarama",Retail & Consumer
+www.canadiantire.ca,"Canadian Tire",Retail & Consumer
+www.couche-tard.com,"Alimentation Couche-Tard",Retail & Consumer
+saputo.com,"Saputo",Retail & Consumer
+rbi.com,"Restaurant Brands International",Retail & Consumer
+www.timhortons.ca,"Tim Hortons",Retail & Consumer
+lululemon.com,"Lululemon",Retail & Consumer
+www.aritzia.com,"Aritzia",Retail & Consumer
+www.canadagoose.com,"Canada Goose",Retail & Consumer
+gildan.com,"Gildan",Retail & Consumer
+www.mapleleaffoods.com,"Maple Leaf Foods",Retail & Consumer
+www.indigo.ca,"Indigo",Retail & Consumer
+cn.ca,"CN",Industrials
+www.cpkcr.com,"CPKC",Industrials
+www.aircanada.com,"Air Canada",Industrials
+www.westjet.com,"WestJet",Industrials
+www.wsp.com,"WSP",Industrials
+www.stantec.com,"Stantec",Industrials
+tfiintl.com,"TFI International",Industrials
+www.wasteconnections.com,"Waste Connections",Industrials
+gflenv.com,"GFL Environmental",Industrials
+bombardier.com,"Bombardier",Industrials
+www.cae.com,"CAE",Industrials
+www.magna.com,"Magna",Industrials
+www.thomsonreuters.com,"Thomson Reuters",Industrials
+rbglobal.com,"RB Global",Industrials
+www.finning.com,"Finning",Industrials
+www.nutrien.com,"Nutrien",Mining & Materials
+barrick.com,"Barrick",Mining & Materials
+agnicoeagle.com,"Agnico Eagle",Mining & Materials
+www.teck.com,"Teck Resources",Mining & Materials
+www.franco-nevada.com,"Franco-Nevada",Mining & Materials
+wheatonpm.com,"Wheaton Precious Metals",Mining & Materials
+www.cameco.com,"Cameco",Mining & Materials
+www.first-quantum.com,"First Quantum",Mining & Materials
+www.kinross.com,"Kinross Gold",Mining & Materials
+www.ivanhoemines.com,"Ivanhoe Mines",Mining & Materials
+www.westfraser.com,"West Fraser",Mining & Materials

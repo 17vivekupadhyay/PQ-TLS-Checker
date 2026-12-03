@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Post-quantum key exchange in Canada</title>
+<style>
+  .viz-root {
+    color-scheme: light;
+    --surface-1: #fcfcfb;
+    --text-primary: #0b0b0b;
+    --text-secondary: #52514e;
+    --text-muted: #6f6e69;
+    --grid: #e6e5e1;
+    --series-1: #2a78d6;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1200px; height: 1200px; }
+  body {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .viz-root {
+    width: 1200px; height: 1200px; padding: 88px 96px 72px;
+    background: var(--surface-1); color: var(--text-primary);
+    display: flex; flex-direction: column;
+  }
+  .eyebrow { font-size: 24px; font-weight: 600; color: var(--text-secondary); letter-spacing: 0.01em; }
+  .hero { margin-top: 40px; font-size: 168px; font-weight: 700; line-height: 0.95; letter-spacing: -0.035em; }
+  .hero-text { margin-top: 24px; font-size: 38px; line-height: 1.3; font-weight: 500; max-width: 960px; text-wrap: balance; }
+  .hero-text .muted { color: var(--text-secondary); font-weight: 400; }
+  hr { margin: 64px 0 48px; border: 0; border-top: 1px solid var(--grid); }
+  h2 { font-size: 34px; font-weight: 650; }
+  .sub { margin-top: 8px; font-size: 24px; color: var(--text-secondary); }
+  svg { margin-top: 28px; overflow: visible; }
+  svg text { font-family: inherit; }
+  .cat { font-size: 28px; fill: var(--text-primary); font-weight: 500; }
+  .val { font-size: 26px; fill: var(--text-primary); font-weight: 600; }
+  .val tspan { fill: var(--text-secondary); font-weight: 400; }
+  .tick { font-size: 20px; fill: var(--text-muted); font-variant-numeric: tabular-nums; }
+  footer { margin-top: auto; font-size: 21px; line-height: 1.45; color: var(--text-secondary); }
+</style>
+</head>
+<body>
+<div class="viz-root">
+  <div class="eyebrow">Post-quantum TLS in Canada · scanned December 3, 2026</div>
+
+  <div class="hero">73.5%</div>
+  <p class="hero-text">of the 1,000 most-visited Canadian websites negotiate hybrid post-quantum key exchange <span class="muted">(X25519MLKEM768)</span></p>
+
+  <hr>
+
+  <h2>Banks lead, universities trail</h2>
+  <p class="sub">Major Canadian sites using post-quantum key exchange, by sector (10 sites each)</p>
+
+  <!-- Source: data/report.json (50-site scan, 2026-12-03): pq_ready / sites per sector. -->
+  <svg id="chart" width="1008" height="360" role="img"
+       aria-label="Banks 10 of 10, Retail 10 of 10, Telecom 9 of 10, Government 7 of 10, Universities 6 of 10">
+    <line x1="200" x2="200" y1="4" y2="328" stroke="var(--grid)" stroke-width="1"/>
+    <text x="200" y="360" text-anchor="middle" class="tick">0%</text>
+    <line x1="364.5" x2="364.5" y1="4" y2="328" stroke="var(--grid)" stroke-width="1"/>
+    <text x="364.5" y="360" text-anchor="middle" class="tick">25%</text>
+    <line x1="529" x2="529" y1="4" y2="328" stroke="var(--grid)" stroke-width="1"/>
+    <text x="529" y="360" text-anchor="middle" class="tick">50%</text>
+    <line x1="693.5" x2="693.5" y1="4" y2="328" stroke="var(--grid)" stroke-width="1"/>
+    <text x="693.5" y="360" text-anchor="middle" class="tick">75%</text>
+    <line x1="858" x2="858" y1="4" y2="328" stroke="var(--grid)" stroke-width="1"/>
+    <text x="858" y="360" text-anchor="middle" class="tick">100%</text>
+    <text x="0" y="40" dominant-baseline="central" class="cat">Banks</text>
+    <path d="M200,28 H854 Q858,28 858,32 V48 Q858,52 854,52 H200 Z" fill="var(--series-1)"/>
+    <text x="874" y="40" dominant-baseline="central" class="val">100%<tspan>  10 of 10</tspan></text>
+    <text x="0" y="104" dominant-baseline="central" class="cat">Retail</text>
+    <path d="M200,92 H854 Q858,92 858,96 V112 Q858,116 854,116 H200 Z" fill="var(--series-1)"/>
+    <text x="874" y="104" dominant-baseline="central" class="val">100%<tspan>  10 of 10</tspan></text>
+    <text x="0" y="168" dominant-baseline="central" class="cat">Telecom</text>
+    <path d="M200,156 H788.2 Q792.2,156 792.2,160 V176 Q792.2,180 788.2,180 H200 Z" fill="var(--series-1)"/>
+    <text x="808.2" y="168" dominant-baseline="central" class="val">90%<tspan>  9 of 10</tspan></text>
+    <text x="0" y="232" dominant-baseline="central" class="cat">Government</text>
+    <path d="M200,220 H656.6 Q660.6,220 660.6,224 V240 Q660.6,244 656.6,244 H200 Z" fill="var(--series-1)"/>
+    <text x="676.6" y="232" dominant-baseline="central" class="val">70%<tspan>  7 of 10</tspan></text>
+    <text x="0" y="296" dominant-baseline="central" class="cat">Universities</text>
+    <path d="M200,284 H590.8 Q594.8,284 594.8,288 V304 Q594.8,308 590.8,308 H200 Z" fill="var(--series-1)"/>
+    <text x="610.8" y="296" dominant-baseline="central" class="val">60%<tspan>  6 of 10</tspan></text>
+  </svg>
+
+  <footer>
+    Method: up to three TLS handshakes per site, no HTTP requests. Measures key exchange only;
+    certificates are still classical almost everywhere.
+  </footer>
+</div>
+
+</body>
+</html>
