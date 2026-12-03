@@ -89,8 +89,12 @@ function ErrorNotice({ error }: { error: ApiError }) {
   return <Notice title={titles[error.code] ?? "Something went wrong"}>{error.message}</Notice>;
 }
 
+function ageMinutes(iso: string): number {
+  return Math.round((Date.now() - new Date(iso).getTime()) / 60000);
+}
+
 function ago(iso: string): string {
-  const mins = Math.round((Date.now() - new Date(iso).getTime()) / 60000);
+  const mins = ageMinutes(iso);
   if (mins < 1) return "just now";
   if (mins === 1) return "1 min ago";
   if (mins < 60) return `${mins} min ago`;
@@ -164,8 +168,9 @@ function ResultCard({ r }: { r: CheckResult }) {
           <div className="min-w-0">
             <h1 className="font-mono text-2xl font-semibold break-all sm:text-3xl">{r.host}</h1>
             <p className="mt-1 text-sm text-stone-500">
-              Checked {r.cached ? ago(r.checkedAt) : "just now"}
-              {r.cached && " (cached for up to an hour)"}
+              {/* On Netlify the CDN serves cached results with cached=false, so go by age too. */}
+              Checked {ago(r.checkedAt)}
+              {(r.cached || ageMinutes(r.checkedAt) >= 1) && " (cached for up to an hour)"}
             </p>
           </div>
           <VerdictBadge verdict={r.verdict} size="lg" />

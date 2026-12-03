@@ -95,6 +95,19 @@ go test -tags live ./internal/probe/       # live: cloudflare.com should be pq_r
 
 ## Deploying
 
+### Netlify
+
+`netlify.toml` builds the frontend, publishes `web/dist/app`, and deploys `netlify/functions/check`, a Go function wrapping the same `probe.Check`. Connect the GitHub repo in Netlify and leave the build settings empty so `netlify.toml` is used.
+
+Because functions keep no memory between requests, two things work differently from `cmd/server`:
+
+- **Cache:** results are cached for an hour at Netlify's CDN (`Netlify-CDN-Cache-Control`), keyed by `?host=`. Other spellings of a host are redirected to the canonical one so they share the entry.
+- **Rate limit:** 10 requests/minute per IP, set on the `/api/check` redirect rule.
+
+Checks run from Netlify's function region (US East by default; Montreal `yul` on paid plans). Netlify runs Go only in Lambda compatibility mode, which it stops accepting on **July 1, 2027**. Move to a container host (below) before then.
+
+### Container hosts
+
 One Docker image (Node build → Go build → distroless). Use a container host with a Toronto region, not a serverless function platform: the cache and rate limiter live in memory.
 
 ```bash

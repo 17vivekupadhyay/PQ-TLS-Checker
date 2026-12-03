@@ -68,6 +68,10 @@ async function getJSON<T>(url: string, signal?: AbortSignal): Promise<T> {
   const body = await res.json().catch(() => null);
   if (!res.ok) {
     const err = body?.error;
+    // A host's own rate limiter (e.g. Netlify's) answers 429 without our JSON body.
+    if (res.status === 429 && !err) {
+      throw new ApiError(429, "rate_limited", "Too many checks from your network. Try again in a minute.");
+    }
     throw new ApiError(res.status, err?.code ?? "error", err?.message ?? `Request failed (${res.status}).`);
   }
   return body as T;

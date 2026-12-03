@@ -1,0 +1,49 @@
+# Netlify deploy: static frontend + one Go function (netlify/functions/check).
+# The Go server in cmd/server and the Dockerfile are the alternative for
+# container hosts such as Fly.io.
+
+[build]
+  command = "npm --prefix web ci && npm --prefix web run build && cp data/report.json web/dist/app/report.json"
+  publish = "web/dist/app"
+  functions = "netlify/functions"
+
+[build.environment]
+  GO_VERSION = "1.26"   # needs Go 1.26+ for the hybrid groups and ConnectionState.CurveID
+  NODE_VERSION = "24"
+
+# The checker. 10 requests a minute per client IP, enforced by Netlify.
+[[redirects]]
+  from = "/api/check"
+  to = "/.netlify/functions/check"
+  status = 200
+  force = true
+  [redirects.rate_limit]
+    window_limit = 10
+    window_size = 60
+    aggregate_by = ["ip", "domain"]
+
+# The Canadian report is a static file copied in at build time.
+[[redirects]]
+  from = "/api/report"
+  to = "/report.json"
+  status = 200
+  force = true
+
+# Single-page app: every other path is handled by the React router.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Frame-Options = "DENY"
+    Content-Security-Policy = "default-src 'self'; img-src 'self' data:; style-src 'self'; frame-ancestors 'none'; base-uri 'none'"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

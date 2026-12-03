@@ -3,6 +3,7 @@ module pqtls
 go 1.26.0
 
 require (
+	github.com/aws/aws-lambda-go v1.55.1
 	golang.org/x/net v0.63.0
 	golang.org/x/time v0.16.0
 )
