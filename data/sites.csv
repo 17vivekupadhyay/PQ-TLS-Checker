@@ -1,0 +1,51 @@
+domain,name,sector
+www.rbc.com,RBC Royal Bank,Banks
+www.td.com,TD Bank,Banks
+www.scotiabank.com,Scotiabank,Banks
+www.bmo.com,BMO,Banks
+www.cibc.com,CIBC,Banks
+www.nbc.ca,National Bank,Banks
+www.desjardins.com,Desjardins,Banks
+www.tangerine.ca,Tangerine,Banks
+www.eqbank.ca,EQ Bank,Banks
+www.atb.com,ATB Financial,Banks
+www.bell.ca,Bell,Telecom
+www.rogers.com,Rogers,Telecom
+www.telus.com,TELUS,Telecom
+www.videotron.com,Vidéotron,Telecom
+www.freedommobile.ca,Freedom Mobile,Telecom
+www.fido.ca,Fido,Telecom
+www.koodomobile.com,Koodo,Telecom
+www.virginplus.ca,Virgin Plus,Telecom
+www.sasktel.com,SaskTel,Telecom
+www.cogeco.ca,Cogeco,Telecom
+www.canada.ca,Government of Canada,Government
+www.ontario.ca,Government of Ontario,Government
+www.quebec.ca,Gouvernement du Québec,Government
+www2.gov.bc.ca,Government of British Columbia,Government
+www.alberta.ca,Government of Alberta,Government
+gov.mb.ca,Government of Manitoba,Government
+www.saskatchewan.ca,Government of Saskatchewan,Government
+www.novascotia.ca,Government of Nova Scotia,Government
+www.toronto.ca,City of Toronto,Government
+ottawa.ca,City of Ottawa,Government
+uwaterloo.ca,University of Waterloo,Universities
+www.utoronto.ca,University of Toronto,Universities
+www.ubc.ca,University of British Columbia,Universities
+www.mcgill.ca,McGill University,Universities
+www.ualberta.ca,University of Alberta,Universities
+www.queensu.ca,Queen's University,Universities
+www.mcmaster.ca,McMaster University,Universities
+www.uottawa.ca,University of Ottawa,Universities
+www.umontreal.ca,Université de Montréal,Universities
+www.uwo.ca,Western University,Universities
+www.canadiantire.ca,Canadian Tire,Retail
+www.loblaws.ca,Loblaws,Retail
+www.shoppersdrugmart.ca,Shoppers Drug Mart,Retail
+www.walmart.ca,Walmart Canada,Retail
+www.costco.ca,Costco Canada,Retail
+www.bestbuy.ca,Best Buy Canada,Retail
+sobeys.com,Sobeys,Retail
+www.metro.ca,Metro,Retail
+www.indigo.ca,Indigo,Retail
+www.homedepot.ca,Home Depot Canada,Retail

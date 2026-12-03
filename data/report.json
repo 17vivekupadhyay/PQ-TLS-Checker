@@ -1,0 +1,1607 @@
+{
+  "scanDate": "2026-12-03T14:57:06Z",
+  "goVersion": "go1.27.3",
+  "method": "Each site was checked with up to three TLS handshakes to port 443 from a single location, without sending any HTTP request. A site counts as supporting hybrid post-quantum key exchange when, offered X25519MLKEM768 alongside classical groups as a browser would, it negotiates X25519MLKEM768. This measures key exchange only, not certificates or authentication.",
+  "sites": [
+    {
+      "domain": "www.rbc.com",
+      "name": "RBC Royal Bank",
+      "sector": "Banks",
+      "result": {
+        "host": "www.rbc.com",
+        "checkedAt": "2026-12-03T14:56:17Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_256_GCM_SHA384",
+          "handshakeMs": 22
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "RSA",
+          "keyDetail": "2048-bit",
+          "signatureAlgorithm": "SHA256-RSA",
+          "subject": "rbcroyalbank.com",
+          "issuer": "Sectigo Public Server Authentication CA OV R36",
+          "notAfter": "2027-03-02T23:59:59Z"
+        }
+      }
+    },
+    {
+      "domain": "www.td.com",
+      "name": "TD Bank",
+      "sector": "Banks",
+      "result": {
+        "host": "www.td.com",
+        "checkedAt": "2026-12-03T14:56:18Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_256_GCM_SHA384",
+          "handshakeMs": 49
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "RSA",
+          "keyDetail": "2048-bit",
+          "signatureAlgorithm": "SHA256-RSA",
+          "subject": "td.com",
+          "issuer": "DigiCert G5 TLS RSA4096 SHA384 2021 CA1",
+          "notAfter": "2027-05-19T23:59:59Z"
+        }
+      }
+    },
+    {
+      "domain": "www.scotiabank.com",
+      "name": "Scotiabank",
+      "sector": "Banks",
+      "result": {
+        "host": "www.scotiabank.com",
+        "checkedAt": "2026-12-03T14:56:19Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_CHACHA20_POLY1305_SHA256",
+          "handshakeMs": 73
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "RSA",
+          "keyDetail": "2048-bit",
+          "signatureAlgorithm": "SHA256-RSA",
+          "subject": "www.scotiabank.com",
+          "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1",
+          "notAfter": "2027-01-29T23:59:59Z"
+        }
+      }
+    },
+    {
+      "domain": "www.bmo.com",
+      "name": "BMO",
+      "sector": "Banks",
+      "result": {
+        "host": "www.bmo.com",
+        "checkedAt": "2026-12-03T14:56:20Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_256_GCM_SHA384",
+          "handshakeMs": 41
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "RSA",
+          "keyDetail": "2048-bit",
+          "signatureAlgorithm": "SHA256-RSA",
+          "subject": "www.bmo.com",
+          "issuer": "DigiCert EV RSA CA G2",
+          "notAfter": "2027-01-02T23:59:59Z"
+        }
+      }
+    },
+    {
+      "domain": "www.cibc.com",
+      "name": "CIBC",
+      "sector": "Banks",
+      "result": {
+        "host": "www.cibc.com",
+        "checkedAt": "2026-12-03T14:56:21Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_256_GCM_SHA384",
+          "handshakeMs": 24
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "RSA",
+          "keyDetail": "2048-bit",
+          "signatureAlgorithm": "SHA256-RSA",
+          "subject": "www.cibc.com",
+          "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1",
+          "notAfter": "2027-04-29T23:59:59Z"
+        }
+      }
+    },
+    {
+      "domain": "www.nbc.ca",
+      "name": "National Bank",
+      "sector": "Banks",
+      "result": {
+        "host": "www.nbc.ca",
+        "checkedAt": "2026-12-03T14:56:22Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_256_GCM_SHA384",
+          "handshakeMs": 18
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "RSA",
+          "keyDetail": "2048-bit",
+          "signatureAlgorithm": "SHA256-RSA",
+          "subject": "mig.bnc.ca",
+          "issuer": "GlobalSign Atlas R46 OV TLS CA 2026 Q4",
+          "notAfter": "2027-05-31T06:45:10Z"
+        }
+      }
+    },
+    {
+      "domain": "www.desjardins.com",
+      "name": "Desjardins",
+      "sector": "Banks",
+      "result": {
+        "host": "www.desjardins.com",
+        "checkedAt": "2026-12-03T14:56:23Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_256_GCM_SHA384",
+          "handshakeMs": 14
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "ECDSA",
+          "keyDetail": "P-256",
+          "signatureAlgorithm": "ECDSA-SHA256",
+          "subject": "www.desjardins.com",
+          "issuer": "Sectigo Public Server Authentication CA OV E36",
+          "notAfter": "2027-01-30T23:59:59Z"
+        }
+      }
+    },
+    {
+      "domain": "www.tangerine.ca",
+      "name": "Tangerine",
+      "sector": "Banks",
+      "result": {
+        "host": "www.tangerine.ca",
+        "checkedAt": "2026-12-03T14:56:24Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_256_GCM_SHA384",
+          "handshakeMs": 16
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "ECDSA",
+          "keyDetail": "P-256",
+          "signatureAlgorithm": "SHA256-RSA",
+          "subject": "www.tangerine.ca",
+          "issuer": "DigiCert EV RSA CA G2",
+          "notAfter": "2027-05-09T23:59:59Z"
+        }
+      }
+    },
+    {
+      "domain": "www.eqbank.ca",
+      "name": "EQ Bank",
+      "sector": "Banks",
+      "result": {
+        "host": "www.eqbank.ca",
+        "checkedAt": "2026-12-03T14:56:25Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_128_GCM_SHA256",
+          "handshakeMs": 29
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "RSA",
+          "keyDetail": "2048-bit",
+          "signatureAlgorithm": "SHA256-RSA",
+          "subject": "www.eqbank.ca",
+          "issuer": "YR1",
+          "notAfter": "2027-01-31T01:51:56Z"
+        }
+      }
+    },
+    {
+      "domain": "www.atb.com",
+      "name": "ATB Financial",
+      "sector": "Banks",
+      "result": {
+        "host": "www.atb.com",
+        "checkedAt": "2026-12-03T14:56:26Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_128_GCM_SHA256",
+          "handshakeMs": 60
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "RSA",
+          "keyDetail": "2048-bit",
+          "signatureAlgorithm": "SHA256-RSA",
+          "subject": "www.atb.com",
+          "issuer": "HydrantID Server CA O1",
+          "notAfter": "2027-06-04T20:48:41Z"
+        }
+      }
+    },
+    {
+      "domain": "www.bell.ca",
+      "name": "Bell",
+      "sector": "Telecom",
+      "result": {
+        "host": "www.bell.ca",
+        "checkedAt": "2026-12-03T14:56:27Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_256_GCM_SHA384",
+          "handshakeMs": 28
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "RSA",
+          "keyDetail": "2048-bit",
+          "signatureAlgorithm": "SHA256-RSA",
+          "subject": "www.bell.ca",
+          "issuer": "Entrust OV TLS Issuing RSA CA 2",
+          "notAfter": "2027-05-19T23:59:59Z"
+        }
+      }
+    },
+    {
+      "domain": "www.rogers.com",
+      "name": "Rogers",
+      "sector": "Telecom",
+      "result": {
+        "host": "www.rogers.com",
+        "checkedAt": "2026-12-03T14:56:28Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_256_GCM_SHA384",
+          "handshakeMs": 18
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "ECDSA",
+          "keyDetail": "P-256",
+          "signatureAlgorithm": "ECDSA-SHA384",
+          "subject": "san-digital-vip-4.rogers.com",
+          "issuer": "DigiCert Global G3 TLS ECC SHA384 2020 CA1",
+          "notAfter": "2027-02-12T23:59:59Z"
+        }
+      }
+    },
+    {
+      "domain": "www.telus.com",
+      "name": "TELUS",
+      "sector": "Telecom",
+      "result": {
+        "host": "www.telus.com",
+        "checkedAt": "2026-12-03T14:56:29Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_128_GCM_SHA256",
+          "handshakeMs": 95
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "ECDSA",
+          "keyDetail": "P-256",
+          "signatureAlgorithm": "ECDSA-SHA256",
+          "subject": "www.telus.com",
+          "issuer": "WE1",
+          "notAfter": "2027-01-20T14:04:31Z"
+        }
+      }
+    },
+    {
+      "domain": "www.videotron.com",
+      "name": "Vidéotron",
+      "sector": "Telecom",
+      "result": {
+        "host": "www.videotron.com",
+        "checkedAt": "2026-12-03T14:56:30Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_256_GCM_SHA384",
+          "handshakeMs": 87
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "ECDSA",
+          "keyDetail": "P-256",
+          "signatureAlgorithm": "ECDSA-SHA384",
+          "subject": "videotron.com",
+          "issuer": "DigiCert G5 TLS ECC SHA384 2021 CA1",
+          "notAfter": "2027-06-16T23:59:59Z"
+        }
+      }
+    },
+    {
+      "domain": "www.freedommobile.ca",
+      "name": "Freedom Mobile",
+      "sector": "Telecom",
+      "result": {
+        "host": "www.freedommobile.ca",
+        "checkedAt": "2026-12-03T14:56:31Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_128_GCM_SHA256",
+          "handshakeMs": 37
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "RSA",
+          "keyDetail": "4096-bit",
+          "signatureAlgorithm": "SHA256-RSA",
+          "subject": "freedommobile.ca",
+          "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1",
+          "notAfter": "2027-04-10T23:59:59Z"
+        }
+      }
+    },
+    {
+      "domain": "www.fido.ca",
+      "name": "Fido",
+      "sector": "Telecom",
+      "result": {
+        "host": "www.fido.ca",
+        "checkedAt": "2026-12-03T14:56:32Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_256_GCM_SHA384",
+          "handshakeMs": 16
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "ECDSA",
+          "keyDetail": "P-256",
+          "signatureAlgorithm": "ECDSA-SHA384",
+          "subject": "san-digital-vip-4.rogers.com",
+          "issuer": "DigiCert Global G3 TLS ECC SHA384 2020 CA1",
+          "notAfter": "2027-02-12T23:59:59Z"
+        }
+      }
+    },
+    {
+      "domain": "www.koodomobile.com",
+      "name": "Koodo",
+      "sector": "Telecom",
+      "result": {
+        "host": "www.koodomobile.com",
+        "checkedAt": "2026-12-03T14:56:33Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_128_GCM_SHA256",
+          "handshakeMs": 19
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "ECDSA",
+          "keyDetail": "P-256",
+          "signatureAlgorithm": "ECDSA-SHA256",
+          "subject": "koodomobile.com",
+          "issuer": "WE1",
+          "notAfter": "2027-01-10T05:56:43Z"
+        }
+      }
+    },
+    {
+      "domain": "www.virginplus.ca",
+      "name": "Virgin Plus",
+      "sector": "Telecom",
+      "result": {
+        "host": "www.virginplus.ca",
+        "checkedAt": "2026-12-03T14:56:34Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_256_GCM_SHA384",
+          "handshakeMs": 27
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "RSA",
+          "keyDetail": "2048-bit",
+          "signatureAlgorithm": "SHA256-RSA",
+          "subject": "www.virginplus.ca",
+          "issuer": "Entrust OV TLS Issuing RSA CA 2",
+          "notAfter": "2027-05-13T23:59:59Z"
+        }
+      }
+    },
+    {
+      "domain": "www.sasktel.com",
+      "name": "SaskTel",
+      "sector": "Telecom",
+      "result": {
+        "host": "www.sasktel.com",
+        "checkedAt": "2026-12-03T14:56:35Z",
+        "cached": false,
+        "verdict": "classical_only",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519",
+          "groupId": 29,
+          "cipherSuite": "TLS_AES_128_GCM_SHA256",
+          "handshakeMs": 47
+        },
+        "pqOnlyProbe": {
+          "ok": false,
+          "reason": "network"
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "RSA",
+          "keyDetail": "2048-bit",
+          "signatureAlgorithm": "SHA256-RSA",
+          "subject": "www.sasktel.com",
+          "issuer": "DigiCert EV RSA CA G2",
+          "notAfter": "2027-06-03T23:59:59Z"
+        }
+      }
+    },
+    {
+      "domain": "www.cogeco.ca",
+      "name": "Cogeco",
+      "sector": "Telecom",
+      "result": {
+        "host": "www.cogeco.ca",
+        "checkedAt": "2026-12-03T14:56:36Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_128_GCM_SHA256",
+          "handshakeMs": 16
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "ECDSA",
+          "keyDetail": "P-256",
+          "signatureAlgorithm": "ECDSA-SHA256",
+          "subject": "www.cogeco.ca",
+          "issuer": "WE1",
+          "notAfter": "2027-02-28T18:19:34Z"
+        }
+      }
+    },
+    {
+      "domain": "www.canada.ca",
+      "name": "Government of Canada",
+      "sector": "Government",
+      "result": {
+        "host": "www.canada.ca",
+        "checkedAt": "2026-12-03T14:56:37Z",
+        "cached": false,
+        "verdict": "classical_only",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "CurveP256",
+          "groupId": 23,
+          "cipherSuite": "TLS_AES_128_GCM_SHA256",
+          "handshakeMs": 54
+        },
+        "pqOnlyProbe": {
+          "ok": false,
+          "reason": "network"
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "RSA",
+          "keyDetail": "2048-bit",
+          "signatureAlgorithm": "SHA256-RSA",
+          "subject": "*.canada.ca",
+          "issuer": "GeoTrust TLS RSA CA G1",
+          "notAfter": "2027-03-11T23:59:59Z"
+        }
+      }
+    },
+    {
+      "domain": "www.ontario.ca",
+      "name": "Government of Ontario",
+      "sector": "Government",
+      "result": {
+        "host": "www.ontario.ca",
+        "checkedAt": "2026-12-03T14:56:38Z",
+        "cached": false,
+        "verdict": "classical_only",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519",
+          "groupId": 29,
+          "cipherSuite": "TLS_AES_256_GCM_SHA384",
+          "handshakeMs": 22
+        },
+        "pqOnlyProbe": {
+          "ok": false,
+          "reason": "network"
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "RSA",
+          "keyDetail": "2048-bit",
+          "signatureAlgorithm": "SHA256-RSA",
+          "subject": "ontario.ca",
+          "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1",
+          "notAfter": "2027-04-07T23:59:59Z"
+        }
+      }
+    },
+    {
+      "domain": "www.quebec.ca",
+      "name": "Gouvernement du Québec",
+      "sector": "Government",
+      "result": {
+        "host": "www.quebec.ca",
+        "checkedAt": "2026-12-03T14:56:39Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_128_GCM_SHA256",
+          "handshakeMs": 62
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "RSA",
+          "keyDetail": "2048-bit",
+          "signatureAlgorithm": "SHA256-RSA",
+          "subject": "www.quebec.ca",
+          "issuer": "Amazon RSA 2048 M04",
+          "notAfter": "2027-02-20T23:59:59Z"
+        }
+      }
+    },
+    {
+      "domain": "www2.gov.bc.ca",
+      "name": "Government of British Columbia",
+      "sector": "Government",
+      "result": {
+        "host": "www2.gov.bc.ca",
+        "checkedAt": "2026-12-03T14:56:40Z",
+        "cached": false,
+        "verdict": "classical_only",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519",
+          "groupId": 29,
+          "cipherSuite": "TLS_AES_128_GCM_SHA256",
+          "handshakeMs": 220
+        },
+        "pqOnlyProbe": {
+          "ok": false,
+          "reason": "network"
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "RSA",
+          "keyDetail": "2048-bit",
+          "signatureAlgorithm": "SHA256-RSA",
+          "subject": "gov.bc.ca",
+          "issuer": "Entrust OV TLS Issuing RSA CA 2",
+          "notAfter": "2027-01-13T23:59:59Z"
+        }
+      }
+    },
+    {
+      "domain": "www.alberta.ca",
+      "name": "Government of Alberta",
+      "sector": "Government",
+      "result": {
+        "host": "www.alberta.ca",
+        "checkedAt": "2026-12-03T14:56:41Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_128_GCM_SHA256",
+          "handshakeMs": 19
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "ECDSA",
+          "keyDetail": "P-256",
+          "signatureAlgorithm": "ECDSA-SHA256",
+          "subject": "www.alberta.ca",
+          "issuer": "WE1",
+          "notAfter": "2027-01-26T13:18:26Z"
+        }
+      }
+    },
+    {
+      "domain": "gov.mb.ca",
+      "name": "Government of Manitoba",
+      "sector": "Government",
+      "result": {
+        "host": "gov.mb.ca",
+        "checkedAt": "2026-12-03T14:56:42Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_256_GCM_SHA384",
+          "handshakeMs": 125
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "RSA",
+          "keyDetail": "4096-bit",
+          "signatureAlgorithm": "SHA256-RSA",
+          "subject": "manitoba.ca",
+          "issuer": "Entrust OV TLS Issuing RSA CA 2",
+          "notAfter": "2027-04-09T23:59:59Z"
+        }
+      }
+    },
+    {
+      "domain": "www.saskatchewan.ca",
+      "name": "Government of Saskatchewan",
+      "sector": "Government",
+      "result": {
+        "host": "www.saskatchewan.ca",
+        "checkedAt": "2026-12-03T14:56:43Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_128_GCM_SHA256",
+          "handshakeMs": 25
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "ECDSA",
+          "keyDetail": "P-256",
+          "signatureAlgorithm": "ECDSA-SHA256",
+          "subject": "www.saskatchewan.ca",
+          "issuer": "WE1",
+          "notAfter": "2027-01-16T19:15:57Z"
+        }
+      }
+    },
+    {
+      "domain": "www.novascotia.ca",
+      "name": "Government of Nova Scotia",
+      "sector": "Government",
+      "result": {
+        "host": "www.novascotia.ca",
+        "checkedAt": "2026-12-03T14:56:44Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_128_GCM_SHA256",
+          "handshakeMs": 79
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "ECDSA",
+          "keyDetail": "P-256",
+          "signatureAlgorithm": "ECDSA-SHA256",
+          "subject": "www.novascotia.ca",
+          "issuer": "WE1",
+          "notAfter": "2027-01-29T07:32:48Z"
+        }
+      }
+    },
+    {
+      "domain": "www.toronto.ca",
+      "name": "City of Toronto",
+      "sector": "Government",
+      "result": {
+        "host": "www.toronto.ca",
+        "checkedAt": "2026-12-03T14:56:45Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_128_GCM_SHA256",
+          "handshakeMs": 19
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "ECDSA",
+          "keyDetail": "P-256",
+          "signatureAlgorithm": "ECDSA-SHA256",
+          "subject": "www.toronto.ca",
+          "issuer": "Amazon ECDSA 256 M04",
+          "notAfter": "2027-05-18T23:59:59Z"
+        }
+      }
+    },
+    {
+      "domain": "ottawa.ca",
+      "name": "City of Ottawa",
+      "sector": "Government",
+      "result": {
+        "host": "ottawa.ca",
+        "checkedAt": "2026-12-03T14:56:46Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_128_GCM_SHA256",
+          "handshakeMs": 23
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "RSA",
+          "keyDetail": "2048-bit",
+          "signatureAlgorithm": "SHA256-RSA",
+          "subject": "ottawa.ca",
+          "issuer": "Entrust OV TLS Issuing RSA CA 2",
+          "notAfter": "2027-04-15T23:59:59Z"
+        }
+      }
+    },
+    {
+      "domain": "uwaterloo.ca",
+      "name": "University of Waterloo",
+      "sector": "Universities",
+      "result": {
+        "host": "uwaterloo.ca",
+        "checkedAt": "2026-12-03T14:56:47Z",
+        "cached": false,
+        "verdict": "no_tls13",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.2",
+          "group": "X25519",
+          "groupId": 29,
+          "cipherSuite": "TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256",
+          "handshakeMs": 25
+        },
+        "pqOnlyProbe": {
+          "ok": false,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "RSA",
+          "keyDetail": "2048-bit",
+          "signatureAlgorithm": "SHA256-RSA",
+          "subject": "uwaterloo.ca",
+          "issuer": "Certainly Intermediate R1",
+          "notAfter": "2026-12-20T18:12:49Z"
+        }
+      }
+    },
+    {
+      "domain": "www.utoronto.ca",
+      "name": "University of Toronto",
+      "sector": "Universities",
+      "result": {
+        "host": "www.utoronto.ca",
+        "checkedAt": "2026-12-03T14:56:48Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_128_GCM_SHA256",
+          "handshakeMs": 12
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "RSA",
+          "keyDetail": "2048-bit",
+          "signatureAlgorithm": "SHA256-RSA",
+          "subject": "live.www.utoronto.ca",
+          "issuer": "YR2",
+          "notAfter": "2027-01-20T02:00:37Z"
+        }
+      }
+    },
+    {
+      "domain": "www.ubc.ca",
+      "name": "University of British Columbia",
+      "sector": "Universities",
+      "result": {
+        "host": "www.ubc.ca",
+        "checkedAt": "2026-12-03T14:56:49Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_128_GCM_SHA256",
+          "handshakeMs": 11
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "RSA",
+          "keyDetail": "2048-bit",
+          "signatureAlgorithm": "SHA256-RSA",
+          "subject": "www.ubc.ca",
+          "issuer": "Amazon RSA 2048 M04",
+          "notAfter": "2027-03-15T23:59:59Z"
+        }
+      }
+    },
+    {
+      "domain": "www.mcgill.ca",
+      "name": "McGill University",
+      "sector": "Universities",
+      "result": {
+        "host": "www.mcgill.ca",
+        "checkedAt": "2026-12-03T14:56:50Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_128_GCM_SHA256",
+          "handshakeMs": 14
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "RSA",
+          "keyDetail": "2048-bit",
+          "signatureAlgorithm": "SHA256-RSA",
+          "subject": "mcgill.ca",
+          "issuer": "Amazon RSA 2048 M01",
+          "notAfter": "2027-02-03T23:59:59Z"
+        }
+      }
+    },
+    {
+      "domain": "www.ualberta.ca",
+      "name": "University of Alberta",
+      "sector": "Universities",
+      "result": {
+        "host": "www.ualberta.ca",
+        "checkedAt": "2026-12-03T14:56:51Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_128_GCM_SHA256",
+          "handshakeMs": 20
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "RSA",
+          "keyDetail": "2048-bit",
+          "signatureAlgorithm": "SHA256-RSA",
+          "subject": "www.ualberta.ca",
+          "issuer": "GlobalSign GCC R46 OV TLS CA 2025",
+          "notAfter": "2027-06-14T12:17:10Z"
+        }
+      }
+    },
+    {
+      "domain": "www.queensu.ca",
+      "name": "Queen's University",
+      "sector": "Universities",
+      "result": {
+        "host": "www.queensu.ca",
+        "checkedAt": "2026-12-03T14:56:52Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_256_GCM_SHA384",
+          "handshakeMs": 11
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "RSA",
+          "keyDetail": "2048-bit",
+          "signatureAlgorithm": "SHA256-RSA",
+          "subject": "queensu.ca",
+          "issuer": "Sectigo Public Server Authentication CA OV R36",
+          "notAfter": "2027-03-10T23:59:59Z"
+        }
+      }
+    },
+    {
+      "domain": "www.mcmaster.ca",
+      "name": "McMaster University",
+      "sector": "Universities",
+      "result": {
+        "host": "www.mcmaster.ca",
+        "checkedAt": "2026-12-03T14:56:53Z",
+        "cached": false,
+        "verdict": "classical_only",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519",
+          "groupId": 29,
+          "cipherSuite": "TLS_AES_256_GCM_SHA384",
+          "handshakeMs": 13
+        },
+        "pqOnlyProbe": {
+          "ok": false,
+          "reason": "network"
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "RSA",
+          "keyDetail": "2048-bit",
+          "signatureAlgorithm": "SHA256-RSA",
+          "subject": "pinwps02.uts.mcmaster.ca",
+          "issuer": "Sectigo Public Server Authentication CA EV R36",
+          "notAfter": "2027-04-22T23:59:59Z"
+        }
+      }
+    },
+    {
+      "domain": "www.uottawa.ca",
+      "name": "University of Ottawa",
+      "sector": "Universities",
+      "result": {
+        "host": "www.uottawa.ca",
+        "checkedAt": "2026-12-03T14:56:54Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_128_GCM_SHA256",
+          "handshakeMs": 13
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "ECDSA",
+          "keyDetail": "P-256",
+          "signatureAlgorithm": "ECDSA-SHA256",
+          "subject": "www.uottawa.ca",
+          "issuer": "WE1",
+          "notAfter": "2027-02-05T13:15:47Z"
+        }
+      }
+    },
+    {
+      "domain": "www.umontreal.ca",
+      "name": "Université de Montréal",
+      "sector": "Universities",
+      "result": {
+        "host": "www.umontreal.ca",
+        "checkedAt": "2026-12-03T14:56:55Z",
+        "cached": false,
+        "verdict": "no_tls13",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.2",
+          "group": "CurveP256",
+          "groupId": 23,
+          "cipherSuite": "TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256",
+          "handshakeMs": 44
+        },
+        "pqOnlyProbe": {
+          "ok": false,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "RSA",
+          "keyDetail": "2048-bit",
+          "signatureAlgorithm": "SHA256-RSA",
+          "subject": "www.umontreal.ca",
+          "issuer": "Entrust OV TLS Issuing RSA CA 2",
+          "notAfter": "2027-02-28T23:59:59Z"
+        }
+      }
+    },
+    {
+      "domain": "www.uwo.ca",
+      "name": "Western University",
+      "sector": "Universities",
+      "result": {
+        "host": "www.uwo.ca",
+        "checkedAt": "2026-12-03T14:56:56Z",
+        "cached": false,
+        "verdict": "classical_only",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519",
+          "groupId": 29,
+          "cipherSuite": "TLS_AES_128_GCM_SHA256",
+          "handshakeMs": 17
+        },
+        "pqOnlyProbe": {
+          "ok": false,
+          "reason": "network"
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "RSA",
+          "keyDetail": "2048-bit",
+          "signatureAlgorithm": "SHA256-RSA",
+          "subject": "*.uwo.ca",
+          "issuer": "Sectigo Public Server Authentication CA OV R36",
+          "notAfter": "2027-03-14T23:59:59Z"
+        }
+      }
+    },
+    {
+      "domain": "www.canadiantire.ca",
+      "name": "Canadian Tire",
+      "sector": "Retail",
+      "result": {
+        "host": "www.canadiantire.ca",
+        "checkedAt": "2026-12-03T14:56:57Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_256_GCM_SHA384",
+          "handshakeMs": 28
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "RSA",
+          "keyDetail": "2048-bit",
+          "signatureAlgorithm": "SHA256-RSA",
+          "subject": "www.canadiantire.ca",
+          "issuer": "GeoTrust TLS RSA CA G1",
+          "notAfter": "2027-05-29T23:59:59Z"
+        }
+      }
+    },
+    {
+      "domain": "www.loblaws.ca",
+      "name": "Loblaws",
+      "sector": "Retail",
+      "result": {
+        "host": "www.loblaws.ca",
+        "checkedAt": "2026-12-03T14:56:58Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_256_GCM_SHA384",
+          "handshakeMs": 24
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "RSA",
+          "keyDetail": "2048-bit",
+          "signatureAlgorithm": "SHA256-RSA",
+          "subject": "www.pcplus.ca",
+          "issuer": "GeoTrust TLS RSA CA G1",
+          "notAfter": "2027-05-15T23:59:59Z"
+        }
+      }
+    },
+    {
+      "domain": "www.shoppersdrugmart.ca",
+      "name": "Shoppers Drug Mart",
+      "sector": "Retail",
+      "result": {
+        "host": "www.shoppersdrugmart.ca",
+        "checkedAt": "2026-12-03T14:56:59Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_256_GCM_SHA384",
+          "handshakeMs": 104
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "ECDSA",
+          "keyDetail": "P-256",
+          "signatureAlgorithm": "ECDSA-SHA384",
+          "subject": "shoppersdrugmart.ca",
+          "issuer": "DigiCert Global G3 TLS ECC SHA384 2020 CA1",
+          "notAfter": "2027-04-17T23:59:59Z"
+        }
+      }
+    },
+    {
+      "domain": "www.walmart.ca",
+      "name": "Walmart Canada",
+      "sector": "Retail",
+      "result": {
+        "host": "www.walmart.ca",
+        "checkedAt": "2026-12-03T14:57:00Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_256_GCM_SHA384",
+          "handshakeMs": 144
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "RSA",
+          "keyDetail": "2048-bit",
+          "signatureAlgorithm": "SHA256-RSA",
+          "subject": "store.walmart.ca",
+          "issuer": "GlobalSign GCC R46 OV TLS CA 2025",
+          "notAfter": "2027-02-07T12:05:56Z"
+        }
+      }
+    },
+    {
+      "domain": "www.costco.ca",
+      "name": "Costco Canada",
+      "sector": "Retail",
+      "result": {
+        "host": "www.costco.ca",
+        "checkedAt": "2026-12-03T14:57:01Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_128_GCM_SHA256",
+          "handshakeMs": 15
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "RSA",
+          "keyDetail": "2048-bit",
+          "signatureAlgorithm": "SHA256-RSA",
+          "subject": "www.costco.ca",
+          "issuer": "Certainly Intermediate R1",
+          "notAfter": "2026-12-20T11:03:19Z"
+        }
+      }
+    },
+    {
+      "domain": "www.bestbuy.ca",
+      "name": "Best Buy Canada",
+      "sector": "Retail",
+      "result": {
+        "host": "www.bestbuy.ca",
+        "checkedAt": "2026-12-03T14:57:02Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_256_GCM_SHA384",
+          "handshakeMs": 18
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "ECDSA",
+          "keyDetail": "P-256",
+          "signatureAlgorithm": "ECDSA-SHA384",
+          "subject": "www.bestbuy.ca",
+          "issuer": "DigiCert Global G3 TLS ECC SHA384 2020 CA1",
+          "notAfter": "2027-03-05T23:59:59Z"
+        }
+      }
+    },
+    {
+      "domain": "sobeys.com",
+      "name": "Sobeys",
+      "sector": "Retail",
+      "result": {
+        "host": "sobeys.com",
+        "checkedAt": "2026-12-03T14:57:03Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_256_GCM_SHA384",
+          "handshakeMs": 54
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "ECDSA",
+          "keyDetail": "P-256",
+          "signatureAlgorithm": "ECDSA-SHA384",
+          "subject": "sobeys.com",
+          "issuer": "YE2",
+          "notAfter": "2027-01-25T15:05:51Z"
+        }
+      }
+    },
+    {
+      "domain": "www.metro.ca",
+      "name": "Metro",
+      "sector": "Retail",
+      "result": {
+        "host": "www.metro.ca",
+        "checkedAt": "2026-12-03T14:57:04Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_128_GCM_SHA256",
+          "handshakeMs": 15
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "ECDSA",
+          "keyDetail": "P-256",
+          "signatureAlgorithm": "ECDSA-SHA256",
+          "subject": "metro.ca",
+          "issuer": "WE1",
+          "notAfter": "2027-01-24T00:35:38Z"
+        }
+      }
+    },
+    {
+      "domain": "www.indigo.ca",
+      "name": "Indigo",
+      "sector": "Retail",
+      "result": {
+        "host": "www.indigo.ca",
+        "checkedAt": "2026-12-03T14:57:05Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_128_GCM_SHA256",
+          "handshakeMs": 17
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "ECDSA",
+          "keyDetail": "P-256",
+          "signatureAlgorithm": "ECDSA-SHA384",
+          "subject": "www.indigo.ca",
+          "issuer": "YE2",
+          "notAfter": "2027-02-05T10:35:37Z"
+        }
+      }
+    },
+    {
+      "domain": "www.homedepot.ca",
+      "name": "Home Depot Canada",
+      "sector": "Retail",
+      "result": {
+        "host": "www.homedepot.ca",
+        "checkedAt": "2026-12-03T14:57:06Z",
+        "cached": false,
+        "verdict": "pq_ready",
+        "negotiated": {
+          "probe": "browser",
+          "tlsVersion": "TLS 1.3",
+          "group": "X25519MLKEM768",
+          "groupId": 4588,
+          "cipherSuite": "TLS_AES_256_GCM_SHA384",
+          "handshakeMs": 16
+        },
+        "pqOnlyProbe": {
+          "ok": true,
+          "skipped": true
+        },
+        "certificate": {
+          "valid": true,
+          "keyType": "RSA",
+          "keyDetail": "2048-bit",
+          "signatureAlgorithm": "SHA256-RSA",
+          "subject": "www.homedepot.ca",
+          "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1",
+          "notAfter": "2027-02-17T23:59:59Z"
+        }
+      }
+    }
+  ]
+}
